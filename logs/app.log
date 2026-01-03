@@ -1,0 +1,264 @@
+2026-01-02T13:51:01.285+08:00  INFO 30205 --- [main] c.e.j.JavaLearningApplication            : Starting JavaLearningApplication using Java 17.0.17 with PID 30205 (/Users/lvling/learn/java/java_learning/target/classes started by lvling in /Users/lvling/learn/java/java_learning)
+2026-01-02T13:51:01.286+08:00 DEBUG 30205 --- [main] c.e.j.JavaLearningApplication            : Running with Spring Boot v3.1.0, Spring v6.0.9
+2026-01-02T13:51:01.287+08:00  INFO 30205 --- [main] c.e.j.JavaLearningApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-01-02T13:51:01.597+08:00  INFO 30205 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-02T13:51:01.623+08:00  INFO 30205 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 1 JPA repository interfaces.
+2026-01-02T13:51:01.854+08:00  INFO 30205 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-01-02T13:51:01.859+08:00  INFO 30205 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-02T13:51:01.859+08:00  INFO 30205 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2026-01-02T13:51:01.905+08:00  INFO 30205 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-02T13:51:01.906+08:00  INFO 30205 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 596 ms
+2026-01-02T13:51:01.950+08:00  WARN 30205 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/autoconfigure/sql/init/DataSourceInitializationConfiguration.class]: No schema scripts found at location 'classpath:schema.sql'
+2026-01-02T13:51:01.952+08:00  INFO 30205 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-01-02T13:51:01.959+08:00  INFO 30205 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-01-02T13:51:01.967+08:00 ERROR 30205 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/autoconfigure/sql/init/DataSourceInitializationConfiguration.class]: No schema scripts found at location 'classpath:schema.sql'
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1770) ~[spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:598) ~[spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:520) ~[spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:326) ~[spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:324) ~[spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:313) ~[spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1156) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:931) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:608) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:733) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:435) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:311) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1305) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1294) ~[spring-boot-3.1.0.jar:3.1.0]
+	at com.example.java_learning.JavaLearningApplication.main(JavaLearningApplication.java:9) ~[classes/:na]
+Caused by: java.lang.IllegalStateException: No schema scripts found at location 'classpath:schema.sql'
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.getScripts(AbstractScriptDatabaseInitializer.java:129) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.applyScripts(AbstractScriptDatabaseInitializer.java:106) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.applySchemaScripts(AbstractScriptDatabaseInitializer.java:98) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.initializeDatabase(AbstractScriptDatabaseInitializer.java:76) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.afterPropertiesSet(AbstractScriptDatabaseInitializer.java:66) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1816) ~[spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1766) ~[spring-beans-6.0.9.jar:6.0.9]
+	... 18 common frames omitted
+
+2026-01-02T13:52:22.540+08:00  INFO 31050 --- [main] c.e.j.JavaLearningApplication            : Starting JavaLearningApplication using Java 17.0.17 with PID 31050 (/Users/lvling/learn/java/java_learning/target/classes started by lvling in /Users/lvling/learn/java/java_learning)
+2026-01-02T13:52:22.541+08:00 DEBUG 31050 --- [main] c.e.j.JavaLearningApplication            : Running with Spring Boot v3.1.0, Spring v6.0.9
+2026-01-02T13:52:22.541+08:00  INFO 31050 --- [main] c.e.j.JavaLearningApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-01-02T13:52:22.862+08:00  INFO 31050 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-02T13:52:22.887+08:00  INFO 31050 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 1 JPA repository interfaces.
+2026-01-02T13:52:23.143+08:00  INFO 31050 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-01-02T13:52:23.149+08:00  INFO 31050 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-02T13:52:23.149+08:00  INFO 31050 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2026-01-02T13:52:23.206+08:00  INFO 31050 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-02T13:52:23.206+08:00  INFO 31050 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 645 ms
+2026-01-02T13:52:23.281+08:00  INFO 31050 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-02T13:52:23.309+08:00  INFO 31050 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.2.Final
+2026-01-02T13:52:23.310+08:00  INFO 31050 --- [main] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2026-01-02T13:52:23.370+08:00  INFO 31050 --- [main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2026-01-02T13:52:23.432+08:00  INFO 31050 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-02T13:52:23.442+08:00  INFO 31050 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-02T13:52:23.527+08:00  INFO 31050 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4a2e1e52
+2026-01-02T13:52:23.528+08:00  INFO 31050 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-02T13:52:23.550+08:00  INFO 31050 --- [main] org.hibernate.orm.dialect                : HHH035001: Using dialect: org.hibernate.dialect.MySQL8Dialect, version: 8.0
+2026-01-02T13:52:23.550+08:00  WARN 31050 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-01-02T13:52:23.642+08:00  INFO 31050 --- [main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2026-01-02T13:52:23.920+08:00  INFO 31050 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-01-02T13:52:23.945+08:00 DEBUG 31050 --- [main] org.hibernate.SQL                        : 
+    alter table user 
+       modify column id  bigint not null auto_increment
+2026-01-02T13:52:23.978+08:00 DEBUG 31050 --- [main] org.hibernate.SQL                        : 
+    alter table user 
+       add column create_time datetime(6)
+2026-01-02T13:52:23.984+08:00 DEBUG 31050 --- [main] org.hibernate.SQL                        : 
+    alter table user 
+       modify column gender  varchar(10)
+2026-01-02T13:52:23.989+08:00 DEBUG 31050 --- [main] org.hibernate.SQL                        : 
+    alter table user 
+       add column update_time datetime(6)
+2026-01-02T13:52:23.995+08:00  INFO 31050 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-02T13:52:24.119+08:00  INFO 31050 --- [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-02T13:52:24.583+08:00  INFO 31050 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-01-02T13:52:24.588+08:00  INFO 31050 --- [main] c.e.j.JavaLearningApplication            : Started JavaLearningApplication in 2.313 seconds (process running for 2.574)
+2026-01-02T13:52:33.741+08:00  INFO 31050 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-02T13:52:33.741+08:00  INFO 31050 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-02T13:52:33.742+08:00  INFO 31050 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-01-02T13:52:33.755+08:00  WARN 31050 --- [http-nio-8080-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+2026-01-02T13:53:31.026+08:00 DEBUG 31050 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.create_time,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.update_time,
+        u1_0.user_name 
+    from
+        user u1_0 
+    where
+        1=1 
+    order by
+        u1_0.id limit ?,
+        ?
+2026-01-02T13:53:36.651+08:00 DEBUG 31050 --- [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.create_time,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.update_time,
+        u1_0.user_name 
+    from
+        user u1_0 
+    where
+        1=1 
+    order by
+        u1_0.id limit ?,
+        ?
+2026-01-02T13:57:39.104+08:00  INFO 31050 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-02T13:57:39.108+08:00  INFO 31050 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-02T13:57:39.115+08:00  INFO 31050 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-02T13:57:57.623+08:00  INFO 34708 --- [main] c.e.j.JavaLearningApplication            : Starting JavaLearningApplication using Java 17.0.17 with PID 34708 (/Users/lvling/learn/java/java_learning/target/classes started by lvling in /Users/lvling/learn/java/java_learning)
+2026-01-02T13:57:57.625+08:00 DEBUG 34708 --- [main] c.e.j.JavaLearningApplication            : Running with Spring Boot v3.1.0, Spring v6.0.9
+2026-01-02T13:57:57.626+08:00  INFO 34708 --- [main] c.e.j.JavaLearningApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-01-02T13:57:57.926+08:00  INFO 34708 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-02T13:57:57.952+08:00  INFO 34708 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 1 JPA repository interfaces.
+2026-01-02T13:57:58.185+08:00  INFO 34708 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-01-02T13:57:58.190+08:00  INFO 34708 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-02T13:57:58.190+08:00  INFO 34708 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2026-01-02T13:57:58.237+08:00  INFO 34708 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-02T13:57:58.237+08:00  INFO 34708 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 594 ms
+2026-01-02T13:57:58.306+08:00  INFO 34708 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-02T13:57:58.334+08:00  INFO 34708 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.2.Final
+2026-01-02T13:57:58.335+08:00  INFO 34708 --- [main] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2026-01-02T13:57:58.395+08:00  INFO 34708 --- [main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2026-01-02T13:57:58.456+08:00  INFO 34708 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-02T13:57:58.463+08:00  INFO 34708 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-02T13:57:58.545+08:00  INFO 34708 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2712e8f4
+2026-01-02T13:57:58.546+08:00  INFO 34708 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-02T13:57:58.566+08:00  INFO 34708 --- [main] org.hibernate.orm.dialect                : HHH035001: Using dialect: org.hibernate.dialect.MySQL8Dialect, version: 8.0
+2026-01-02T13:57:58.567+08:00  WARN 34708 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-01-02T13:57:58.661+08:00  INFO 34708 --- [main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2026-01-02T13:57:58.944+08:00  INFO 34708 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-01-02T13:57:58.969+08:00 DEBUG 34708 --- [main] org.hibernate.SQL                        : 
+    alter table user 
+       modify column create_time  datetime(6)
+2026-01-02T13:57:58.980+08:00 DEBUG 34708 --- [main] org.hibernate.SQL                        : 
+    alter table user 
+       modify column update_time  datetime(6)
+2026-01-02T13:57:58.985+08:00  INFO 34708 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-02T13:57:59.106+08:00  INFO 34708 --- [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-02T13:57:59.566+08:00  INFO 34708 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-01-02T13:57:59.572+08:00  INFO 34708 --- [main] c.e.j.JavaLearningApplication            : Started JavaLearningApplication in 2.173 seconds (process running for 2.379)
+2026-01-02T13:58:03.829+08:00  INFO 34708 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-02T13:58:03.829+08:00  INFO 34708 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-02T13:58:03.830+08:00  INFO 34708 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-01-02T13:58:03.960+08:00 DEBUG 34708 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.create_time,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.update_time,
+        u1_0.user_name 
+    from
+        user u1_0 
+    where
+        1=1 
+    order by
+        u1_0.id limit ?,
+        ?
+2026-01-02T14:01:56.108+08:00  INFO 34708 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-02T14:01:56.115+08:00  INFO 34708 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-02T14:01:56.124+08:00  INFO 34708 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-02T14:01:57.525+08:00  INFO 37203 --- [main] c.e.j.JavaLearningApplication            : Starting JavaLearningApplication using Java 17.0.17 with PID 37203 (/Users/lvling/learn/java/java_learning/target/classes started by lvling in /Users/lvling/learn/java/java_learning)
+2026-01-02T14:01:57.527+08:00 DEBUG 37203 --- [main] c.e.j.JavaLearningApplication            : Running with Spring Boot v3.1.0, Spring v6.0.9
+2026-01-02T14:01:57.527+08:00  INFO 37203 --- [main] c.e.j.JavaLearningApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-01-02T14:01:57.830+08:00  INFO 37203 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-02T14:01:57.854+08:00  INFO 37203 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 1 JPA repository interfaces.
+2026-01-02T14:01:58.081+08:00  INFO 37203 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-01-02T14:01:58.086+08:00  INFO 37203 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-02T14:01:58.087+08:00  INFO 37203 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2026-01-02T14:01:58.132+08:00  INFO 37203 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-02T14:01:58.132+08:00  INFO 37203 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 584 ms
+2026-01-02T14:01:58.199+08:00  INFO 37203 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-02T14:01:58.226+08:00  INFO 37203 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.2.Final
+2026-01-02T14:01:58.229+08:00  INFO 37203 --- [main] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2026-01-02T14:01:58.288+08:00  INFO 37203 --- [main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2026-01-02T14:01:58.349+08:00  INFO 37203 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-02T14:01:58.358+08:00  INFO 37203 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-02T14:01:58.436+08:00  INFO 37203 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@44b9c7c4
+2026-01-02T14:01:58.437+08:00  INFO 37203 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-02T14:01:58.457+08:00  INFO 37203 --- [main] org.hibernate.orm.dialect                : HHH035001: Using dialect: org.hibernate.dialect.MySQL8Dialect, version: 8.0
+2026-01-02T14:01:58.458+08:00  WARN 37203 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-01-02T14:01:58.555+08:00  INFO 37203 --- [main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2026-01-02T14:01:58.839+08:00  INFO 37203 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-01-02T14:01:58.865+08:00 DEBUG 37203 --- [main] org.hibernate.SQL                        : 
+    alter table user 
+       modify column create_time  datetime(6)
+2026-01-02T14:01:58.877+08:00 DEBUG 37203 --- [main] org.hibernate.SQL                        : 
+    alter table user 
+       modify column update_time  datetime(6)
+2026-01-02T14:01:58.882+08:00  INFO 37203 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-02T14:01:59.002+08:00  INFO 37203 --- [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-02T14:01:59.455+08:00  INFO 37203 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-01-02T14:01:59.461+08:00  INFO 37203 --- [main] c.e.j.JavaLearningApplication            : Started JavaLearningApplication in 2.16 seconds (process running for 2.365)
+2026-01-02T14:02:02.807+08:00  INFO 37203 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-02T14:02:02.808+08:00  INFO 37203 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-02T14:02:02.809+08:00  INFO 37203 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-01-02T14:02:02.936+08:00 DEBUG 37203 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.create_time,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.update_time,
+        u1_0.user_name 
+    from
+        user u1_0 
+    where
+        1=1 
+    order by
+        u1_0.id limit ?,
+        ?
+2026-01-02T14:03:00.837+08:00 DEBUG 37203 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.create_time,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.update_time,
+        u1_0.user_name 
+    from
+        user u1_0 
+    where
+        u1_0.id=?
+2026-01-02T14:03:07.807+08:00  INFO 37203 --- [http-nio-8080-exec-3] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 140 ms
+2026-01-02T14:24:57.867+08:00 DEBUG 37203 --- [http-nio-8080-exec-10] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.create_time,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.update_time,
+        u1_0.user_name 
+    from
+        user u1_0 
+    where
+        1=1 
+    order by
+        u1_0.id limit ?,
+        ?
+2026-01-02T14:41:24.318+08:00  WARN 37203 --- [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m55s657ms).
+2026-01-02T14:58:17.578+08:00  WARN 37203 --- [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m23s254ms).
+2026-01-02T15:06:10.615+08:00  INFO 37203 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-02T15:06:10.619+08:00  INFO 37203 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-02T15:06:10.620+08:00  INFO 37203 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
